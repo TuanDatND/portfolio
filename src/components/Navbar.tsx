@@ -72,7 +72,7 @@ const Navbar = () => {
           {initials}
         </a>
         <a
-          href={`mailto:${config.contact.email}`}
+          href={`mailto:${config.contact.email}?subject=Portfolio%20Contact`}
           className="navbar-connect"
           data-cursor="disable"
         >

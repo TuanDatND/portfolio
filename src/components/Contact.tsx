@@ -64,7 +64,7 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href={`mailto:${config.contact.email}`} data-cursor="disable">
+              <a href={`mailto:${config.contact.email}?subject=Portfolio%20Contact`} data-cursor="disable">
                 {config.contact.email}
               </a>
             </p>

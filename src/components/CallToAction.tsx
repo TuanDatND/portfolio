@@ -6,13 +6,11 @@ const CallToAction = () => {
     <div className="cta-section">
       <div className="cta-buttons">
         <a 
-          href={config.contact.linkedin} 
-          target="_blank" 
-          rel="noopener noreferrer" 
+          href={`mailto:${config.contact.email}?subject=Portfolio%20Contact`}
           className="cta-btn cta-btn-hire"
           data-cursor="disable"
         >
-          Let's Connect →
+          Email Me →
         </a>
       </div>
     </div>
