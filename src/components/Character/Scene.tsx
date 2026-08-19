@@ -12,7 +12,6 @@ import {
 } from "./utils/mouseUtils";
 import setAnimations from "./utils/animationUtils";
 import { setProgress } from "../Loading";
-import createBlackGlasses from "./utils/glasses";
 
 const Scene = () => {
   const canvasDiv = useRef<HTMLDivElement | null>(null);
@@ -63,13 +62,7 @@ const Scene = () => {
           let character = gltf.scene;
           setChar(character);
           scene.add(character);
-          headBone =
-            character.getObjectByName("spine.006") ||
-            character.getObjectByName("spine006") ||
-            null;
-          if (headBone && !headBone.getObjectByName("blackGlasses")) {
-            headBone.add(createBlackGlasses());
-          }
+          headBone = character.getObjectByName("spine006") || null;
           screenLight = character.getObjectByName("screenlight") || null;
           progress.loaded().then(() => {
             setTimeout(() => {
