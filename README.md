@@ -1,6 +1,10 @@
 # Nguyen Dinh Tuan Dat - Portfolio
 
+![Portfolio thumbnail](./public/images/portfolio-thumbnail.png)
+
 An interactive 3D portfolio for Nguyen Dinh Tuan Dat, a Software Engineering student and Java Backend Developer.
+
+Live site: https://portfolio.tuandat.space/
 
 ## Tech stack
 
