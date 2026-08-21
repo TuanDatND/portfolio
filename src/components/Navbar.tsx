@@ -5,6 +5,7 @@ import { gsap } from "gsap";
 import Lenis from "lenis";
 import "./styles/Navbar.css";
 import { config } from "../config";
+import { getGmailComposeUrl } from "../utils/email";
 
 gsap.registerPlugin(ScrollTrigger);
 export let lenis: Lenis | null = null;
@@ -92,7 +93,9 @@ const Navbar = () => {
           {initials}
         </a>
         <a
-          href={`mailto:${config.contact.email}?subject=Portfolio%20Contact`}
+          href={getGmailComposeUrl(config.contact.email)}
+          target="_blank"
+          rel="noopener noreferrer"
           className="navbar-connect"
           data-cursor="disable"
         >

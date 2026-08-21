@@ -1,6 +1,7 @@
 import { MdArrowOutward, MdCopyright } from "react-icons/md";
 import "./styles/Contact.css";
 import { config } from "../config";
+import { getGmailComposeUrl } from "../utils/email";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useEffect } from "react";
@@ -64,7 +65,12 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href={`mailto:${config.contact.email}?subject=Portfolio%20Contact`} data-cursor="disable">
+              <a
+                href={getGmailComposeUrl(config.contact.email)}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="disable"
+              >
                 {config.contact.email}
               </a>
             </p>
