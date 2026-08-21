@@ -43,13 +43,13 @@ body {
     overflow: auto !important;
     height: auto !important;
     min-height: 100vh !important;
-    touch-action: manipulation;
+    touch-action: pan-y;
   }
 
   html {
     overflow-x: hidden !important;
     overflow-y: auto !important;
-    touch-action: manipulation;
+    touch-action: pan-y;
   }
 
   /* Ensure no fixed elements block scrolling */

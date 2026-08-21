@@ -209,8 +209,20 @@
 }
 
 @media screen and (max-width: 600px) {
+  .techstack-new {
+    min-height: auto;
+    padding: 70px 0;
+  }
+
+  .techstack-content {
+    width: 100%;
+    padding: 0 14px;
+    box-sizing: border-box;
+  }
+
   .techstack-content h2 {
     font-size: 36px;
+    margin-bottom: 28px;
   }
   
   .techstack-pyramid {
@@ -219,6 +231,7 @@
   
   .techstack-row {
     gap: 6px;
+    width: 100%;
   }
   
   .techstack-item {

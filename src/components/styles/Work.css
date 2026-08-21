@@ -303,6 +303,14 @@
     margin-left: 0;
     padding-right: 0;
     gap: 0;
+    width: 100%;
+    transform: none !important;
+    overflow: hidden;
+  }
+
+  .work-flex::before,
+  .work-flex::after {
+    display: none;
   }
 
   .work-box {
@@ -312,6 +320,7 @@
     border-right: none;
     border-bottom: 1px solid #363636;
     gap: 20px;
+    transform: none !important;
   }
 
   .work-flex .work-box:nth-child(even) {

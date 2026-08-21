@@ -7,7 +7,20 @@ export function initialFX() {
   if (lenis) {
     lenis.start();
   }
-  document.getElementsByTagName("main")[0].classList.add("main-active");
+  const main = document.getElementsByTagName("main")[0];
+  main?.classList.add("main-active");
+
+  // Text splitting and infinite GSAP timelines are unnecessary on mobile and
+  // make touch scrolling more expensive. Keep the complete animation on PC.
+  if (window.innerWidth <= 768) {
+    gsap.set([".header", ".icons-section", ".nav-fade"], { opacity: 1 });
+    gsap.set(
+      [".landing-intro", ".landing-info", ".landing-info-h2", ".landing-h2-1", ".landing-h2-info"],
+      { opacity: 1, clearProps: "transform,filter" }
+    );
+    return;
+  }
+
   gsap.to("body", {
     backgroundColor: "#0b080c",
     duration: 0.5,
@@ -73,12 +86,16 @@ export function initialFX() {
     }
   );
 
-  var landingText3 = new TextSplitter(".landing-h2-info-1", TextProps);
+  const alternateSpecialty = document.querySelector(".landing-h2-info-1");
   var landingText4 = new TextSplitter(".landing-h2-1", TextProps);
-  var landingText5 = new TextSplitter(".landing-h2-2", TextProps);
+  const alternateTitle = document.querySelector(".landing-h2-2");
 
-  LoopText(landingText2, landingText3);
-  LoopText(landingText4, landingText5);
+  if (alternateSpecialty) {
+    LoopText(landingText2, new TextSplitter(alternateSpecialty, TextProps));
+  }
+  if (alternateTitle) {
+    LoopText(landingText4, new TextSplitter(alternateTitle, TextProps));
+  }
 }
 
 function LoopText(Text1: TextSplitter, Text2: TextSplitter) {
