@@ -1,4 +1,4 @@
-# Nguyen Dinh Tuan Dat - Portfolio
+# Nguyen Dinh Tuan Dat SWE - Portfolio
 
 ![Portfolio thumbnail](./public/images/portfolio-thumbnail.png)
 
