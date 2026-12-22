@@ -25,14 +25,32 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tuan Dat — Java Backend & Distributed Systems Engineer",
+  metadataBase: new URL("https://portfolio.tuandat.space"),
+  title: "Nguyen Dinh Tuan Dat | Java Backend Developer",
   description:
     "Portfolio of Nguyễn Đình Tuấn Đạt — Software Engineering student specializing in Java 21/25, Spring Boot, event-driven architecture, concurrency control, and AWS/Azure cloud infrastructure.",
   openGraph: {
-    title: "Tuan Dat — Java Backend & Distributed Systems Engineer",
+    title: "Nguyen Dinh Tuan Dat | Java Backend Developer",
     description:
       "Production Java/Spring Boot backends, event-driven RAG platforms, multi-tenant container control planes, and Multi-AZ cloud deployments.",
+    url: "https://portfolio.tuandat.space",
+    siteName: "Tuan Dat Portfolio",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Nguyen Dinh Tuan Dat — Java Backend & Distributed Systems Portfolio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Nguyen Dinh Tuan Dat | Java Backend Developer",
+    description:
+      "Production Java/Spring Boot backends, event-driven architecture, concurrency control, and AWS/Azure cloud deployments.",
+    images: ["/og-image.png"],
   },
 };
 
